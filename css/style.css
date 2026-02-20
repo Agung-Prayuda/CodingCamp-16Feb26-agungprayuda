@@ -1,0 +1,75 @@
+.table-row-transition {
+    transition: all 0.3s ease;
+}
+
+.table-row-hover:hover {
+    background-color: #f9fafb;
+}
+
+.status-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #8b5cf6;
+}
+
+.action-btn {
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#emptyRow {
+    animation: fadeIn 0.5s ease;
+}
+
+@media (max-width: 640px) {
+    table {
+        font-size: 14px;
+    }
+    
+    .px-4 {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    
+    .py-3 {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+}
+
+input[type="date"] {
+    min-width: 140px;
+}
+
+.overflow-x-auto::-webkit-scrollbar {
+    height: 6px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: #c4b5fd;
+    border-radius: 10px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+    background: #8b5cf6;
+}
